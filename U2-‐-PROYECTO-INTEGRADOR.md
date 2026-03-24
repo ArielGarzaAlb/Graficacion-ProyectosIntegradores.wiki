@@ -1,4 +1,4 @@
-# [Animación en Blender Frame por Frame]
+# Animación en Blender Frame por Frame
 
 > Animación 2D frame por frame creada con **Blender** y la herramienta **Grease Pencil**.
 ![0001-0020-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e4c4db43-a7ea-415d-b606-96620b93008b)
